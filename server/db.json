@@ -1,0 +1,165 @@
+{
+  "users": [
+    {
+      "id": "7869",
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "admin": true
+    },
+    {
+      "id": "1110",
+      "username": "jane_smith",
+      "email": "janesimth@yahoo.com",
+      "password": "mypassword",
+      "admin": false
+    },
+    {
+      "id": "2766",
+      "username": "Ayman",
+      "email": "ayman@yahoo.com",
+      "password": "mypassword",
+      "admin": false
+    },
+    {
+      "id": "cb15",
+      "username": "Ahmed",
+      "email": "Ahmed@gmail.com",
+      "password": "mypassword",
+      "admin": false
+    },
+    {
+      "id": "f772",
+      "email": "rahma@gmail.com",
+      "password": "rahma123",
+      "admin": false
+    },
+    {
+      "id": "22e8",
+      "username": "Yasser",
+      "email": "yasser@gmail.com",
+      "password": "123412341234",
+      "admin": false
+    },
+    {
+      "email": "mahmoud@email.com",
+      "password": "102030102030",
+      "confirmPass": "102030102030",
+      "id": "4271"
+    },
+    {
+      "id": "331b",
+      "username": "mahmoud ",
+      "email": "abc@em.com",
+      "password": "1020301020",
+      "admin": false
+    },
+    {
+      "id": "19cb",
+      "username": "ali ",
+      "email": "ali@email.com",
+      "password": "1020301020"
+    }
+  ],
+  "books": [
+    {
+      "id": "1",
+      "title": "The Silent Patient",
+      "description": "A psychological thriller about a woman who stops speaking after a shocking act of violence.",
+      "author": "Alex Michaelides",
+      "year": 2019,
+      "category": "Thriller",
+      "image": "book1",
+      "Publisher": "Printarea Studios",
+      "authorPhoto": "author1"
+    },
+    {
+      "id": "2",
+      "title": "Atomic Habits",
+      "description": "A guide to building good habits and breaking bad ones with small daily improvements.",
+      "author": "James Clear",
+      "year": 2018,
+      "category": "Self-Help",
+      "image": "book2",
+      "Publisher": "Penguin Random House",
+      "authorPhoto": "author2"
+    },
+    {
+      "id": "3",
+      "title": "Project Hail Mary",
+      "description": "A lone astronaut must save Earth from disaster while uncovering unexpected allies in space.",
+      "author": "Andy Weir",
+      "year": 2021,
+      "category": "Science Fiction",
+      "image": "book3",
+      "Publisher": "Simon and Schuster",
+      "authorPhoto": "author3"
+    },
+    {
+      "id": "4",
+      "title": "To Kill a Mockingbird",
+      "description": "A novel about racial injustice and moral growth in the Deep South.",
+      "author": "Harper Lee",
+      "year": 1960,
+      "category": "Classic",
+      "image": "book4",
+      "Publisher": "Simon and Schuster",
+      "authorPhoto": "author4"
+    },
+    {
+      "id": "5",
+      "title": "Pushing Clouds",
+      "description": "A psychological thriller about a woman who stops speaking after a shocking act of violence.",
+      "author": "Alex Michaelides",
+      "year": 2019,
+      "category": "Advanture",
+      "image": "book5",
+      "Publisher": "Printarea Studios",
+      "authorPhoto": "author1"
+    },
+    {
+      "id": "6",
+      "title": "Homie",
+      "description": "A guide to building good habits and breaking bad ones with small daily improvements.",
+      "author": "James Clear",
+      "year": 2018,
+      "category": "Self-Help",
+      "image": "book6",
+      "Publisher": "HarperCollins",
+      "authorPhoto": "author2"
+    },
+    {
+      "id": "7",
+      "title": "Seconds",
+      "description": "A lone astronaut must save Earth from disaster while uncovering unexpected allies in space.",
+      "author": "Andy Weir",
+      "year": 2021,
+      "category": "Sports",
+      "image": "book7",
+      "Publisher": "Scholastic",
+      "authorPhoto": "author3"
+    },
+    {
+      "id": "8",
+      "title": "REWORK",
+      "description": "A novel about racial injustice and moral growth in the Deep South.",
+      "author": "Harper Lee",
+      "year": 1960,
+      "category": "Thriller",
+      "image": "book8",
+      "Publisher": "HarperCollins",
+      "authorPhoto": "author4"
+    },
+    {
+      "id": "9",
+      "title": "A Heavy Life",
+      "description": "A guide to building good habits and breaking bad ones with small daily improvements.",
+      "author": "James Clear",
+      "year": 2018,
+      "category": "Story",
+      "image": "book12",
+      "Publisher": "HarperCollins",
+      "authorPhoto": "author2"
+    }
+  ]
+}
